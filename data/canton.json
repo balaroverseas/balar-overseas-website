@@ -1,0 +1,40 @@
+{
+  "_help": "Edit this file to change the Canton Fair page. sheetUrl = your Google Apps Script web app URL (see canton-sheet-setup.md); leave it empty and the form opens WhatsApp instead. mapImage = path to the official hall map picture (e.g. assets/img/canton/floorplan.png); leave empty to hide it. Fair dates are NOT confirmed by the organizer yet: update them when the official calendar is out. Package details come from the Balar Overseas poster.",
+  "sheetUrl": "",
+  "mapImage": "",
+  "edition": "141st Canton Fair, Spring 2027",
+  "venue": "Canton Fair Complex, Pazhou, Guangzhou, China",
+  "departure": "Delegation dates: to be announced",
+  "datesNote": "Fair dates are not final. Phase 1 is expected 15-19 April 2027. Phase 2 and Phase 3 dates will be added once the organizer confirms them.",
+  "duration": "7 Days / 6 Nights (Phase 1, 2 and 3)",
+  "price": "₹57,499/-",
+  "priceNote": "Package price. Flight not included.",
+  "options": [
+    { "name": "Normal entry (visa included)", "d": "We arrange your China visa. Visa is included in the package price." },
+    { "name": "144 via Hong Kong entry", "d": "144-hour visa-free entry route via Hong Kong. Our team confirms your eligibility and documents before you book." }
+  ],
+  "phases": [
+    { "name": "Phase 1", "image": "assets/img/canton/phase1.webp", "dates": "15-19 Apr 2027 (expected)", "themes": ["Electronics and household appliances", "Lighting", "Machinery", "Hardware and tools", "Vehicles and spare parts", "New energy"] },
+    { "name": "Phase 2", "image": "assets/img/canton/phase2.webp", "dates": "To be confirmed", "themes": ["Ceramics and household items", "Gifts and decorations", "Building materials", "Furniture"] },
+    { "name": "Phase 3", "image": "assets/img/canton/phase3.webp", "dates": "To be confirmed", "themes": ["Textiles and garments", "Shoes and bags", "Food", "Medicines and health products", "Office supplies", "Toys"] }
+  ],
+  "planNote": "Categories can change between sessions. We confirm the exact halls for your products before you travel.",
+  "days": [
+    { "t": "Day 1", "d": "Arrival in Guangzhou. Hotel/apartment transfer, check-in and overnight stay." },
+    { "t": "Days 2-4", "d": "Canton Fair visit. Hotel/apartment stay. Breakfast 7:30 to 9:15 AM. Dinner 8 to 10 PM." },
+    { "t": "Day 5", "d": "Wholesale market visit. Hotel/apartment stay. Breakfast 7:30 to 9:15 AM. Dinner 8 to 10 PM." },
+    { "t": "Day 6", "d": "Free day / local market visit. Hotel/apartment stay. Breakfast 7:30 to 9:15 AM. Dinner 8 to 10 PM." },
+    { "t": "Day 7", "d": "Check-out and departure. Hotel/apartment check-out, proceed to airport." }
+  ],
+  "included": [
+    { "i": "bed", "t": "Hotel and apartment stay" },
+    { "i": "food", "t": "Breakfast (7:30 to 9:15 AM) and dinner (8 to 10 PM)" },
+    { "i": "bus", "t": "Local transportation (metro / bus)" },
+    { "i": "card", "t": "Metro card included" },
+    { "i": "shield", "t": "Travel insurance included" },
+    { "i": "globe", "t": "Visa included (normal entry)" },
+    { "i": "store", "t": "Local market guidance" }
+  ],
+  "notIncluded": ["Flight tickets"],
+  "benefits": ["Meet suppliers", "Find new products", "Grow your business", "Explore market trends", "Expand your network"]
+}

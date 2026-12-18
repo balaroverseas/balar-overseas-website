@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Canton Fair Delegation | Balar Overseas</title>
+<meta name="description" content="Join the Balar Overseas business delegation to Canton Fair, Guangzhou. See the floor plan, trip plan and register online.">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/img/favicon-64.png?v=2">
+<link rel="icon" type="image/png" sizes="256x256" href="assets/img/favicon.png?v=2">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@500;600;700;800&family=Inter:wght@400;500;600&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+} }
+</script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<link rel="stylesheet" href="css/canton.css">
+<script type="module" src="js/pages/canton.js"></script>
+</head>
+<body>
+<div class="cursor" aria-hidden="true"><span></span></div>
+
+<!-- ================= HEADER ================= -->
+<header class="site-head" data-theme="dark">
+  <div class="topbar">
+    <div class="ticker mono"><div class="ticker-track">
+      <span>NEWS: Balar Overseas now handles 18,120+ packages door-to-door across India</span>
+      <span>China ⇄ India sea freight: weekly consolidated LCL departures from Guangzhou &amp; Yiwu</span>
+      <span>New: pre-shipment quality inspection reports shared within 24 hours</span>
+    </div></div>
+    <div class="top-links mono"><a href="https://wa.me/919898977266" target="_blank" rel="noopener">Track shipment</a><span>|</span><a href="contact.html">Get a quote</a></div>
+  </div>
+  <div class="bar">
+    <a href="index.html" class="logo" aria-label="Balar Overseas home"><span class="lg lg-full"><img src="assets/img/logo-on-dark.webp" alt="Balar Overseas"><img src="assets/img/logo-on-light.webp" alt=""><sup class="tm" aria-hidden="true">TM</sup></span><span class="lg lg-mark"><img src="assets/img/mark-on-dark.webp" alt=""><img src="assets/img/mark-on-light.webp" alt=""><sup class="tm" aria-hidden="true">TM</sup></span></a>
+    <button class="menu-btn mono" id="menuBtn" aria-expanded="false"><i class="dots"><b></b><b></b><b></b></i><span>Menu</span></button>
+    <nav class="navlist mono" aria-label="Main"><a href="about.html">About</a><a href="services.html">Services</a><a href="industries.html">Industries</a><a href="canton-fair.html">Canton Fair</a><a href="index.html#why">Why us</a><a href="contact.html">Contact</a></nav>
+    <a href="contact.html" class="pill">Work with us</a>
+  </div>
+  <div class="menu-panel" id="menuPanel">
+    <button class="menu-close mono" id="menuClose"><i>✕</i> Close</button>
+    <nav><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="industries.html">Industries</a><a href="canton-fair.html">Canton Fair</a><a href="index.html#why">Why us</a><a href="contact.html">Contact</a></nav>
+    <a class="menu-cta mono" href="contact.html">Work with us</a>
+    <div class="menu-foot mono">Connect with us:</div>
+    <a class="menu-mail" href="mailto:balaroverseas@gmail.com">balaroverseas@gmail.com</a>
+  </div>
+</header>
+
+<!-- ================= CANTON FAIR DELEGATION ================= -->
+<section class="cf-hero" data-theme="dark">
+  <div class="wrap">
+    <div class="mono ph-crumb2"><a href="index.html">Home</a> / Canton Fair delegation</div>
+    <h1 class="display cf-title" id="cfTitle">Visit Canton Fair with Balar Overseas</h1>
+    <p class="cf-sub" id="cfSub">Join our business delegation to Guangzhou. We plan your hall visits, meet the right factories with you, and handle shipping to India.</p>
+    <div class="cf-meta mono" id="cfMeta"></div>
+    <div class="cf-price"><span class="mono" id="cfDur"></span><b class="display" id="cfPrice"></b><small class="mono" id="cfPriceNote"></small></div>
+    <div class="cf-cta"><a class="cf-btn" href="#register">Register now</a><a class="cf-btn cf-line" href="#plan">See floor plan</a></div>
+    <p class="cf-warn mono" id="cfWarn"></p>
+  </div>
+</section>
+
+<section class="cf-sec" id="plan" data-theme="light">
+  <div class="wrap">
+    <h2 class="display cf-h">Floor plan: what is in each phase</h2>
+    <p class="cf-lead">Canton Fair runs in three phases and each phase shows different products. Pick the phase that matches what you buy.</p>
+    <div class="cf-phases" id="cfPhases"></div>
+    <figure class="cf-map" id="cfMap" hidden>
+      <img id="cfMapImg" alt="Canton Fair hall floor plan" loading="lazy" decoding="async">
+      <figcaption class="mono">Official hall map. Check the organizer's website for the latest layout.</figcaption>
+    </figure>
+    <p class="cf-note" id="cfPlanNote"></p>
+  </div>
+</section>
+
+<section class="cf-sec cf-alt" data-theme="light">
+  <div class="wrap">
+    <h2 class="display cf-h">Your trip, day by day</h2>
+    <ol class="cf-days" id="cfDays"></ol>
+    <div class="cf-incbox">
+      <h3 class="cf-inchead mono">Package includes</h3>
+      <ul class="cf-inc" id="cfInc"></ul>
+      <p class="cf-not" id="cfNot" hidden></p>
+    </div>
+    <h2 class="display cf-h2">Choose your entry</h2>
+    <p class="cf-lead">Pick how you want to enter China. Your choice is filled in the registration form.</p>
+    <div class="cf-opts" id="cfOpts"></div>
+    <ul class="cf-ben" id="cfBen"></ul>
+  </div>
+</section>
+
+<section class="cf-sec cf-regsec" id="register" data-theme="light">
+  <div class="wrap cf-regwrap">
+    <form class="cf-form" id="cfForm" novalidate>
+      <div class="cf-formhead">
+        <span class="cf-chip mono" id="cfChip">Registration · takes 1 minute</span>
+        <h2 class="display cf-h">Register for the delegation</h2>
+        <p class="cf-lead" id="cfFormLead">Fill in your details. Our team will call you within 24 hours.</p>
+      </div>
+      <div class="cf-group"><span class="cf-gnum">1</span><h3>About you</h3></div>
+      <div class="cf-fields">
+        <input name="name" placeholder="Your full name *" required autocomplete="name">
+        <input name="company" placeholder="Company name" autocomplete="organization">
+        <input name="phone" placeholder="Phone / WhatsApp *" required autocomplete="tel" inputmode="tel">
+        <input name="city" placeholder="City">
+        <input name="email" type="email" placeholder="Email" autocomplete="email" class="full">
+      </div>
+      <div class="cf-group"><span class="cf-gnum">2</span><h3>Your trip</h3></div>
+      <div class="cf-fields">
+        <select name="phase" required><option value="">Which phase? *</option><option>Phase 1</option><option>Phase 2</option><option>Phase 3</option><option>More than one phase</option><option>Not sure</option></select>
+        <select name="people"><option value="">Number of people travelling</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5 or more</option></select>
+        <select name="entry" class="full"><option value="">Entry option</option><option>Normal entry (visa included)</option><option>144 via Hong Kong entry</option><option>Not sure, please guide me</option></select>
+        <input name="products" placeholder="Products you want to buy *" required class="full">
+        <input name="budget" placeholder="Approx. buying budget (optional)" class="full">
+        <textarea name="message" placeholder="Anything else we should know" class="full"></textarea>
+      </div>
+      <label class="cf-consent"><input type="checkbox" name="consent" required><span>I agree that Balar Overseas may contact me about this trip. See the <a href="privacy-policy.html">privacy policy</a>.</span></label>
+      <div class="cf-submit">
+        <button type="submit" class="cf-btn cf-dark" id="cfSend">Submit registration</button>
+        <a class="cf-btn cf-line cf-darkline" id="cfWa" href="https://wa.me/919898977266" target="_blank" rel="noopener">Register on WhatsApp</a>
+        <small id="cfNote">Fields marked * are required. No payment is taken on this form.</small>
+      </div>
+    </form>
+    <aside class="cf-side">
+      <h3>Questions?</h3>
+      <p>Call or WhatsApp our team.</p>
+      <p class="cf-sidelinks"><a href="tel:+919898977266">+91 98989 77266 <em>India</em></a><a href="tel:+8617602077266">+86 176 0207 7266 <em>China</em></a><a href="mailto:balaroverseas@gmail.com">balaroverseas@gmail.com</a></p>
+      <ul class="cf-sidelist mono"><li>Reply within 24 hours</li><li>Visa included (normal entry)</li><li>Local market guidance</li></ul>
+    </aside>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer data-theme="light">
+  <div class="wrap">
+    <div class="f-head"><p class="f-tag">One partner.<br>Every shipment, factory to door.</p></div>
+    <div class="f-nav">
+      <div><span class="mono">Socials</span>
+        <div class="f-soc-icons">
+          <a href="https://www.facebook.com/balar.overseas/" target="_blank" rel="noopener" aria-label="Facebook">fb</a>
+          <a href="https://www.instagram.com/balaroverseas/" target="_blank" rel="noopener" aria-label="Instagram">ig</a>
+          <a href="https://www.linkedin.com/in/balar-overseas-a5806a246/" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+          <a href="https://wa.me/919898977266" target="_blank" rel="noopener" aria-label="WhatsApp">wa</a>
+        </div>
+      </div>
+      <div><span class="mono">Menu</span>
+        <ul class="f-menu"><li><a href="index.html">Home</a></li><li><a href="about.html">About us</a></li><li><a href="services.html">Services</a></li><li><a href="industries.html">Industries</a></li><li><a href="canton-fair.html">Canton Fair</a></li><li><a href="index.html#why">Why us</a></li><li><a href="contact.html">Contact us</a></li></ul>
+      </div>
+      <div><span class="mono">Get a quote</span><p class="f-quote">Tell us what you want to import — we reply within one working day.</p><a class="f-dir" href="contact.html">↪ Send an enquiry</a></div>
+    </div>
+    <div class="f-tabs">
+      <div class="f-tabbar mono"><button class="on" data-t="ind">Industries</button><button data-t="svc">Services</button></div>
+      <div class="f-marquee"><div class="f-track" id="fTrack"></div></div>
+    </div>    <div class="f-top">
+      <img class="f-img" src="assets/img/photos/balar-overseas-2.webp" alt="">
+      <div class="f-contact">
+        <div><span class="mono">Email</span><a href="mailto:balaroverseas@gmail.com">balaroverseas@gmail.com</a></div>
+        <div><span class="mono">Hotline</span><a href="tel:+919898977266">+91 98989 77266 (India)</a><a href="tel:+8617602077266">+86 176 0207 7266 (China)</a></div>
+        <div><span class="mono">Office hours</span><b>Monday – Saturday / 10 AM – 7 PM</b></div>
+      </div>
+    </div>
+    <div class="f-mid">
+      <div>
+        <span class="mono">Head office</span>
+        <p class="f-addr">146, Royal Square, Opp. Silver Business Point,<br>Utran, Surat, Gujarat 394105, India</p>
+        <a class="f-dir" href="https://www.google.com/maps/search/?api=1&query=Balar+Overseas+Surat" target="_blank" rel="noopener">↪ Directions on Google</a>
+        <span class="mono f-op">Operating across</span>
+        <p class="f-ops">India / China</p>
+        <div class="f-social"><a href="https://www.facebook.com/balar.overseas/" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/balaroverseas/" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/balar-overseas-a5806a246/" target="_blank" rel="noopener">LinkedIn</a></div>
+      </div>
+      <canvas id="footMap"></canvas>
+    </div>
+    <div class="f-legal mono"><span>© <span id="yr">2026</span> Balar Overseas. All rights reserved.</span><span>Surat · Guangzhou</span></div>
+    <div class="f-reg mono"><span>Registered name: Balar Overseas</span><span>GSTIN: 24BOEPB8334M2ZV</span><span>IEC: BOEPB8334M</span></div>
+    <div class="f-links mono"><a href="privacy-policy.html">Privacy policy</a><a href="terms.html">Terms &amp; conditions</a><a href="shipping-policy.html">Shipping policy</a></div>
+  </div>
+  <div class="f-particles"><canvas id="footParticles"></canvas></div>
+</footer>
+
+<a class="wa" href="https://wa.me/919898977266" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.5 1.7 6.5L3 29l6.7-1.7c1.9 1 4.1 1.6 6.3 1.6 7.2 0 13-5.8 13-13S23.2 3 16 3zm0 23.7c-2 0-4-.5-5.7-1.6l-.4-.2-4 1 1.1-3.9-.3-.4A10.6 10.6 0 015.3 16C5.3 10.1 10.1 5.3 16 5.3S26.7 10.1 26.7 16 21.9 26.7 16 26.7zm5.9-8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.8 8.8 0 01-4.4-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.8 1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 2.1.9 3 1 4 .8.7-.1 1.9-.8 2.2-1.5s.3-1.4.2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg></a>
+</body>
+</html>
