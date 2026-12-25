@@ -1,6 +1,6 @@
 {
   "_help": "Edit this file to change the Canton Fair page. sheetUrl = your Google Apps Script web app URL (see canton-sheet-setup.md); leave it empty and the form opens WhatsApp instead. mapImage = path to the official hall map picture (e.g. assets/img/canton/floorplan.png); leave empty to hide it. Fair dates are NOT confirmed by the organizer yet: update them when the official calendar is out. Package details come from the Balar Overseas poster.",
-  "sheetUrl": "",
+  "sheetUrl": "https://script.google.com/macros/s/AKfycbwMBQRuLIOqTJGqsde7JER9Vzn9GCtrTQjZC2rYRU35iz7Db9jnzt4IfOb64N0NVFF6-g/exec",
   "mapImage": "",
   "edition": "141st Canton Fair, Spring 2027",
   "venue": "Canton Fair Complex, Pazhou, Guangzhou, China",
